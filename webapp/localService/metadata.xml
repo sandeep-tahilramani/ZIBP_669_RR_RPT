@@ -1,0 +1,209 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:Reference xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx"
+		Uri="https://sap/opu/odata/iwfnd/catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='S4H')/$value"><edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/></edmx:Reference>
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZC_IBP_669_RECRATERPT_CDS" xml:lang="en" sap:schema-version="1"><Annotation xmlns="http://docs.oasis-open.org/odata/ns/edm" Term="Core.SchemaVersion" String="1.0.0"/>
+			<EntityType Name="I_AddressType" sap:label="Address" sap:content-version="1">
+				<Key><PropertyRef Name="AddressID"/></Key><Property Name="AddressID" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Address number"/><Property Name="CareOfName" Type="Edm.String" MaxLength="40" sap:label="c/o" sap:quickinfo="c/o name"/><Property Name="AdditionalStreetSuffixName" Type="Edm.String" MaxLength="40" sap:label="Street 5"/><Property Name="CorrespondenceLanguage" Type="Edm.String" MaxLength="2" sap:label="Language Key"/><Property Name="PrfrdCommMediumType" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Comm. Method"
+					sap:quickinfo="Communication Method (Key) (Business Address Services)"/><Property Name="POBox" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="PO Box"/><Property Name="POBoxIsWithoutNumber" Type="Edm.Boolean" sap:display-format="UpperCase" sap:label="PO Box w/o No."
+					sap:quickinfo="Flag: PO Box Without Number"/><Property Name="POBoxPostalCode" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="PO Box Postal Code"/><Property Name="POBoxLobbyName" Type="Edm.String" MaxLength="40" sap:label="PO Box Lobby"/><Property Name="POBoxDeviatingCityName" Type="Edm.String" MaxLength="40" sap:label="PO Box City" sap:quickinfo="PO Box city"/><Property Name="POBoxDeviatingRegion" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="PO Box Region"
+					sap:quickinfo="Region for PO Box (Country, State, Province, ...)"/><Property Name="POBoxDeviatingCountry" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="PO box country"/><Property Name="DeliveryServiceTypeCode" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Delvry Serv Type"
+					sap:quickinfo="Type of Delivery Service"/><Property Name="DeliveryServiceNumber" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Delivery Service No."
+					sap:quickinfo="Number of Delivery Service"/><Property Name="AddressTimeZone" Type="Edm.String" MaxLength="6" sap:display-format="UpperCase" sap:label="Time zone"
+					sap:quickinfo="Address time zone"/><Property Name="FullName" Type="Edm.String" MaxLength="80" sap:label="Fullname"
+					sap:quickinfo="Fullname of a party (Bus. Partner, Org. Unit, Doc. address)"/><Property Name="CityName" Type="Edm.String" MaxLength="40" sap:label="City"/><Property Name="District" Type="Edm.String" MaxLength="40" sap:label="District"/><Property Name="CityCode" Type="Edm.String" MaxLength="12" sap:display-format="UpperCase" sap:label="City Code"
+					sap:quickinfo="City code for city/street file"/><Property Name="HomeCityName" Type="Edm.String" MaxLength="40" sap:label="Different City" sap:quickinfo="City (different from postal city)"/><Property Name="PostalCode" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Postal Code"
+					sap:quickinfo="City postal code"/><Property Name="CompanyPostalCode" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Company Postal Code"
+					sap:quickinfo="Company Postal Code (for Large Customers)"/><Property Name="StreetName" Type="Edm.String" MaxLength="60" sap:label="Street"/><Property Name="StreetPrefixName" Type="Edm.String" MaxLength="40" sap:label="Street 2"/><Property Name="AdditionalStreetPrefixName" Type="Edm.String" MaxLength="40" sap:label="Street 3"/><Property Name="StreetSuffixName" Type="Edm.String" MaxLength="40" sap:label="Street 4"/><Property Name="HouseNumber" Type="Edm.String" MaxLength="10" sap:label="House Number"/><Property Name="HouseNumberSupplementText" Type="Edm.String" MaxLength="10" sap:label="Supplement" sap:quickinfo="House number supplement"/><Property Name="Building" Type="Edm.String" MaxLength="20" sap:label="Building Code" sap:quickinfo="Building (Number or Code)"/><Property Name="Floor" Type="Edm.String" MaxLength="10" sap:label="Floor" sap:quickinfo="Floor in building"/><Property Name="RoomNumber" Type="Edm.String" MaxLength="10" sap:label="Room Number" sap:quickinfo="Room or Appartment Number"/><Property Name="Country" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Country Key"/><Property Name="Region" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="Region"
+					sap:quickinfo="Region (State, Province, County)"/><Property Name="County" Type="Edm.String" MaxLength="40" sap:label="County"/><Property Name="FormOfAddress" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Title"
+					sap:quickinfo="Form-of-Address Key"/><Property Name="BusinessPartnerName1" Type="Edm.String" MaxLength="40" sap:label="Name" sap:quickinfo="Name 1"/><Property Name="BusinessPartnerName2" Type="Edm.String" MaxLength="40" sap:label="Name 2"/><Property Name="Nation" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Address Version"
+					sap:quickinfo="Version ID for International Addresses"/><Property Name="PhoneNumber" Type="Edm.String" MaxLength="30" sap:display-format="UpperCase" sap:label="Telephone"
+					sap:quickinfo="First telephone no.: dialling code+number"/><Property Name="FaxNumber" Type="Edm.String" MaxLength="30" sap:display-format="UpperCase" sap:label="Fax"
+					sap:quickinfo="First fax no.: dialling code+number"/><Property Name="SearchTerm1" Type="Edm.String" MaxLength="20" sap:display-format="UpperCase" sap:label="Search Term 1"/><Property Name="SearchTerm2" Type="Edm.String" MaxLength="20" sap:display-format="UpperCase" sap:label="Search Term 2"/><Property Name="StreetSearch" Type="Edm.String" MaxLength="25" sap:display-format="UpperCase" sap:label="Street"
+					sap:quickinfo="Street Name in Uppercase for Search Help"/><Property Name="CitySearch" Type="Edm.String" MaxLength="25" sap:display-format="UpperCase" sap:label="City"
+					sap:quickinfo="City name in Uppercase for Search Help"/><Property Name="BusinessPartnerName3" Type="Edm.String" MaxLength="40" sap:label="Name 3"/><Property Name="BusinessPartnerName4" Type="Edm.String" MaxLength="40" sap:label="Name 4"/><Property Name="TaxJurisdiction" Type="Edm.String" MaxLength="15" sap:display-format="UpperCase" sap:label="Tax Jurisdiction"/><Property Name="TransportZone" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Transportation Zone"
+					sap:quickinfo="Transportation zone to or from which the goods are delivered"/><Property Name="Person" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Person number"/></EntityType>
+			<EntityType Name="I_LocationType" sap:label="Location" sap:value-list="true" sap:content-version="1">
+				<Key><PropertyRef Name="Location"/><PropertyRef Name="Plant"/></Key><Property Name="Location" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:text="LocationName"
+					sap:label="Location"/><Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:text="to_Plant/PlantName"
+					sap:label="Plant" sap:value-list="standard"/><Property Name="AddressID" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Address number"
+					sap:value-list="standard"/><Property Name="LocationName" Type="Edm.String" MaxLength="40" sap:label="Location Name"/><NavigationProperty Name="to_Address" Relationship="ZC_IBP_669_RECRATERPT_CDS.assoc_62CF1B20CC89AB49A6F37BB8C871C773"
+					FromRole="FromRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773" ToRole="ToRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"/><NavigationProperty Name="to_Plant" Relationship="ZC_IBP_669_RECRATERPT_CDS.assoc_F778B890BBA60D1C2B56669BEA4D31FF"
+					FromRole="FromRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF" ToRole="ToRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"/></EntityType>
+			<EntityType Name="I_MaterialType" sap:label="Material" sap:value-list="true" sap:content-version="1">
+				<Key><PropertyRef Name="Material"/></Key><Property Name="Material" Type="Edm.String" Nullable="false" MaxLength="40" sap:display-format="UpperCase" sap:text="Material_Text"
+					sap:label="Material" sap:quickinfo="Material Number"/><Property Name="Material_Text" Type="Edm.String" MaxLength="40" sap:label="Material description" sap:creatable="false" sap:updatable="false"/><Property Name="MaterialType" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Material type"/><Property Name="MaterialGroup" Type="Edm.String" MaxLength="9" sap:display-format="UpperCase" sap:label="Material Group"/><Property Name="MaterialBaseUnit" Type="Edm.String" MaxLength="3" sap:text="to_BaseUnit/UnitOfMeasure_Text" sap:label="Base Unit of Measure"
+					sap:value-list="standard" sap:semantics="unit-of-measure"/><Property Name="MaterialGrossWeight" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="MaterialWeightUnit" sap:label="Gross Weight"/><Property Name="MaterialNetWeight" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="MaterialWeightUnit" sap:label="Net weight"/><Property Name="MaterialWeightUnit" Type="Edm.String" MaxLength="3" sap:text="to_WeightUnit/UnitOfMeasure_Text" sap:label="Weight unit"
+					sap:quickinfo="Weight Unit" sap:value-list="standard" sap:semantics="unit-of-measure"/><Property Name="MaterialManufacturerNumber" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Manufacturer"
+					sap:quickinfo="Manufacturer number"/><Property Name="MaterialManufacturerPartNumber" Type="Edm.String" MaxLength="40" sap:display-format="UpperCase" sap:label="Mfr Part Number"
+					sap:quickinfo="Manufacturer Part Number"/><Property Name="AuthorizationGroup" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Authorization Group"/><Property Name="IsBatchManagementRequired" Type="Edm.Boolean" sap:display-format="UpperCase" sap:label="Batch management"
+					sap:quickinfo="Batch management requirement indicator"/><NavigationProperty Name="to_BaseUnit" Relationship="ZC_IBP_669_RECRATERPT_CDS.assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"
+					FromRole="FromRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A" ToRole="ToRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"/><NavigationProperty Name="to_WeightUnit" Relationship="ZC_IBP_669_RECRATERPT_CDS.assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"
+					FromRole="FromRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227" ToRole="ToRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"/></EntityType>
+			<EntityType Name="I_PlantType" sap:label="Plant" sap:content-version="1">
+				<Key><PropertyRef Name="Plant"/></Key><Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:text="PlantName"
+					sap:label="Plant"/><Property Name="PlantName" Type="Edm.String" MaxLength="30" sap:label="Plant Name"/><Property Name="ValuationArea" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Valuation area"/><Property Name="PlantCustomer" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Customer No. - Plant"
+					sap:quickinfo="Customer Number of Plant"/><Property Name="PlantSupplier" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Supplier No. Plant"
+					sap:quickinfo="Supplier Number of Plant"/><Property Name="FactoryCalendar" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Factory Calendar"
+					sap:quickinfo="Factory calendar key"/><Property Name="DefaultPurchasingOrganization" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase"
+					sap:label="Purch. organization" sap:quickinfo="Purchasing organization"/><Property Name="SalesOrganization" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Sales Organization"
+					sap:quickinfo="Sales Organization for Intercompany Billing"/><Property Name="AddressID" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Address"/><Property Name="PlantCategory" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Plant cat."
+					sap:quickinfo="Plant category"/><Property Name="DistributionChannel" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="Distrib.channel"
+					sap:quickinfo="Distribution channel for intercompany billing"/></EntityType>
+			<EntityType Name="I_UnitOfMeasureType" sap:label="Unit of Measure" sap:content-version="1">
+				<Key><PropertyRef Name="UnitOfMeasure"/></Key><Property Name="UnitOfMeasure" Type="Edm.String" Nullable="false" MaxLength="3" sap:text="UnitOfMeasure_Text" sap:label="Int. meas. unit"
+					sap:quickinfo="Unit of Measurement" sap:semantics="unit-of-measure"/><Property Name="UnitOfMeasure_Text" Type="Edm.String" MaxLength="30" sap:label="Unit text"
+					sap:quickinfo="Unit of Measurement Text (Maximum 30 Characters)" sap:creatable="false" sap:updatable="false"/><Property Name="UnitOfMeasureDimension" Type="Edm.String" MaxLength="6" sap:display-format="UpperCase" sap:label="Dimension"
+					sap:quickinfo="Dimension key"/><Property Name="UnitOfMeasureISOCode" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:label="ISO code"
+					sap:quickinfo="ISO code for unit of measurement"/><Property Name="UnitOfMeasureNumberOfDecimals" Type="Edm.Int16" sap:label="Decimal Rounding"
+					sap:quickinfo="No. of decimal places for rounding"/><Property Name="UnitOfMeasureDspNmbrOfDcmls" Type="Edm.Int16" sap:label="Decimal Places"
+					sap:quickinfo="Number of decimal places for number display"/></EntityType>
+			<EntityType Name="ZC_IBP_669_RECRATERPTType" sap:label="Recipe Rate Report Consumption View" sap:content-version="1">
+				<Key><PropertyRef Name="MaterialNumber"/><PropertyRef Name="Location"/></Key><Property Name="MaterialNumber" Type="Edm.String" Nullable="false" MaxLength="40" sap:display-format="UpperCase"
+					sap:required-in-filter="true" sap:label="Material" sap:quickinfo="Material Number" sap:value-list="standard"/><Property Name="Location" Type="Edm.String" Nullable="false" MaxLength="4" sap:display-format="UpperCase" sap:required-in-filter="true"
+					sap:label="Location" sap:quickinfo="Plant" sap:value-list="standard"/><Property Name="ProductionVersion" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:required-in-filter="true"
+					sap:label="ProductionVersion" sap:quickinfo="Production Version"/><Property Name="TaskListGroup" Type="Edm.String" MaxLength="8" sap:display-format="UpperCase" sap:required-in-filter="true"
+					sap:label="TaskListGroup" sap:quickinfo="Key for Task List Group"/><Property Name="TaskListType" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Task List Type"/><Property Name="StndValue" Type="Edm.Decimal" Precision="9" Scale="3" sap:unit="UOMOfStndValue" sap:label="Standard Value"/><Property Name="StandardValue" Type="Edm.Decimal" Precision="14" Scale="3"/><Property Name="UOMOfStndValue" Type="Edm.String" MaxLength="3" sap:label="Standard Value Unit"
+					sap:quickinfo="Unit of Measurement of Standard Value" sap:semantics="unit-of-measure"/><Property Name="objectid" Type="Edm.String" MaxLength="8" sap:display-format="NonNegative" sap:label="Object ID"/><Property Name="ControlKey" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:required-in-filter="true"
+					sap:label="ControlKey" sap:quickinfo="Control key"/><Property Name="Counter" Type="Edm.String" MaxLength="8" sap:display-format="NonNegative" sap:label="Counter"
+					sap:quickinfo="Internal counter"/><Property Name="PlMatstatus" Type="Edm.String" MaxLength="2" sap:display-format="UpperCase" sap:label="PlMatstatus"
+					sap:quickinfo="Plant-Specific Material Status"/><Property Name="TaskListUsage" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:required-in-filter="true"
+					sap:label="TaskListUsage" sap:quickinfo="Task list usage"/><Property Name="Status" Type="Edm.String" MaxLength="3" sap:display-format="UpperCase" sap:required-in-filter="true" sap:label="Status"/><Property Name="Operation" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Operation"
+					sap:quickinfo="Operation/Activity Number"/><Property Name="OperationText" Type="Edm.String" MaxLength="40" sap:label="OperationText" sap:quickinfo="Operation short text"/><Property Name="ResourseID" Type="Edm.String" MaxLength="8" sap:display-format="UpperCase" sap:label="ResourseID"
+					sap:quickinfo="Work center"/><Property Name="BaseQuantity" Type="Edm.Decimal" Precision="13" Scale="3" sap:unit="UOM" sap:label="BaseQuantity"
+					sap:quickinfo="Base Quantity"/><Property Name="pcapaconsumption" Type="Edm.Decimal" Precision="17" Scale="3" sap:label="pcapaconsumption"/><Property Name="UOM" Type="Edm.String" MaxLength="3" sap:label="Unit" sap:quickinfo="Unit of measure for activity"
+					sap:semantics="unit-of-measure"/><Property Name="ValidFromDate" Type="Edm.DateTime" Precision="0" sap:display-format="Date" sap:required-in-filter="true"
+					sap:label="ValidFromDate" sap:quickinfo="Valid-From Date"/></EntityType>
+			<Association Name="assoc_EBF97F0698BDC76F1E3AF501F0F18E9A" sap:content-version="1"><End Type="ZC_IBP_669_RECRATERPT_CDS.I_MaterialType" Multiplicity="1" Role="FromRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"/><End Type="ZC_IBP_669_RECRATERPT_CDS.I_UnitOfMeasureType" Multiplicity="0..1" Role="ToRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"/>
+				<ReferentialConstraint>
+					<Principal Role="ToRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"><PropertyRef Name="UnitOfMeasure"/></Principal>
+					<Dependent Role="FromRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"><PropertyRef Name="MaterialBaseUnit"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<Association Name="assoc_B46BCF309A9B43CB25FCEFE1CC5B4227" sap:content-version="1"><End Type="ZC_IBP_669_RECRATERPT_CDS.I_MaterialType" Multiplicity="1" Role="FromRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"/><End Type="ZC_IBP_669_RECRATERPT_CDS.I_UnitOfMeasureType" Multiplicity="0..1" Role="ToRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"/>
+				<ReferentialConstraint>
+					<Principal Role="ToRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"><PropertyRef Name="UnitOfMeasure"/></Principal>
+					<Dependent Role="FromRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"><PropertyRef Name="MaterialWeightUnit"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<Association Name="assoc_F778B890BBA60D1C2B56669BEA4D31FF" sap:content-version="1"><End Type="ZC_IBP_669_RECRATERPT_CDS.I_LocationType" Multiplicity="1" Role="FromRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"/><End Type="ZC_IBP_669_RECRATERPT_CDS.I_PlantType" Multiplicity="1" Role="ToRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"/>
+				<ReferentialConstraint>
+					<Principal Role="ToRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"><PropertyRef Name="Plant"/></Principal>
+					<Dependent Role="FromRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"><PropertyRef Name="Plant"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<Association Name="assoc_62CF1B20CC89AB49A6F37BB8C871C773" sap:content-version="1"><End Type="ZC_IBP_669_RECRATERPT_CDS.I_LocationType" Multiplicity="1" Role="FromRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"/><End Type="ZC_IBP_669_RECRATERPT_CDS.I_AddressType" Multiplicity="0..1" Role="ToRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"/>
+				<ReferentialConstraint>
+					<Principal Role="ToRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"><PropertyRef Name="AddressID"/></Principal>
+					<Dependent Role="FromRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"><PropertyRef Name="AddressID"/></Dependent>
+				</ReferentialConstraint>
+			</Association>
+			<EntityContainer Name="ZC_IBP_669_RECRATERPT_CDS_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="I_Address" EntityType="ZC_IBP_669_RECRATERPT_CDS.I_AddressType" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:content-version="1"/><EntitySet Name="I_Location" EntityType="ZC_IBP_669_RECRATERPT_CDS.I_LocationType" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:searchable="true" sap:content-version="1"/><EntitySet Name="I_Material" EntityType="ZC_IBP_669_RECRATERPT_CDS.I_MaterialType" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:searchable="true" sap:content-version="1"/><EntitySet Name="I_Plant" EntityType="ZC_IBP_669_RECRATERPT_CDS.I_PlantType" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:searchable="true" sap:content-version="1"/><EntitySet Name="I_UnitOfMeasure" EntityType="ZC_IBP_669_RECRATERPT_CDS.I_UnitOfMeasureType" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:searchable="true" sap:content-version="1"/><EntitySet Name="ZC_IBP_669_RECRATERPT" EntityType="ZC_IBP_669_RECRATERPT_CDS.ZC_IBP_669_RECRATERPTType" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:requires-filter="true" sap:content-version="1"/>
+				<AssociationSet Name="assoc_B46BCF309A9B43CB25FCEFE1CC5B4227" Association="ZC_IBP_669_RECRATERPT_CDS.assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"
+					sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"><End EntitySet="I_Material" Role="FromRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"/><End EntitySet="I_UnitOfMeasure" Role="ToRole_assoc_B46BCF309A9B43CB25FCEFE1CC5B4227"/></AssociationSet>
+				<AssociationSet Name="assoc_F778B890BBA60D1C2B56669BEA4D31FF" Association="ZC_IBP_669_RECRATERPT_CDS.assoc_F778B890BBA60D1C2B56669BEA4D31FF"
+					sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"><End EntitySet="I_Location" Role="FromRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"/><End EntitySet="I_Plant" Role="ToRole_assoc_F778B890BBA60D1C2B56669BEA4D31FF"/></AssociationSet>
+				<AssociationSet Name="assoc_EBF97F0698BDC76F1E3AF501F0F18E9A" Association="ZC_IBP_669_RECRATERPT_CDS.assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"
+					sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"><End EntitySet="I_Material" Role="FromRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"/><End EntitySet="I_UnitOfMeasure" Role="ToRole_assoc_EBF97F0698BDC76F1E3AF501F0F18E9A"/></AssociationSet>
+				<AssociationSet Name="assoc_62CF1B20CC89AB49A6F37BB8C871C773" Association="ZC_IBP_669_RECRATERPT_CDS.assoc_62CF1B20CC89AB49A6F37BB8C871C773"
+					sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:content-version="1"><End EntitySet="I_Location" Role="FromRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"/><End EntitySet="I_Address" Role="ToRole_assoc_62CF1B20CC89AB49A6F37BB8C871C773"/></AssociationSet>
+			</EntityContainer>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.I_LocationType/Plant">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Plant"/><PropertyValue Property="CollectionPath" String="I_Plant"/><PropertyValue Property="SearchSupported" Bool="true"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="Plant"/><PropertyValue Property="ValueListProperty" String="Plant"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="PlantName"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.I_LocationType/AddressID">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Address"/><PropertyValue Property="CollectionPath" String="I_Address"/><PropertyValue Property="SearchSupported" Bool="false"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="AddressID"/><PropertyValue Property="ValueListProperty" String="AddressID"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.I_MaterialType/MaterialBaseUnit">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Unit of Measure"/><PropertyValue Property="CollectionPath" String="I_UnitOfMeasure"/><PropertyValue Property="SearchSupported" Bool="false"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="MaterialBaseUnit"/><PropertyValue Property="ValueListProperty" String="UnitOfMeasure"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="UnitOfMeasure_Text"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.I_MaterialType/MaterialWeightUnit">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Unit of Measure"/><PropertyValue Property="CollectionPath" String="I_UnitOfMeasure"/><PropertyValue Property="SearchSupported" Bool="false"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="MaterialWeightUnit"/><PropertyValue Property="ValueListProperty" String="UnitOfMeasure"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="UnitOfMeasure_Text"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.ZC_IBP_669_RECRATERPTType/MaterialNumber">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Material"/><PropertyValue Property="CollectionPath" String="I_Material"/><PropertyValue Property="SearchSupported" Bool="true"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="MaterialNumber"/><PropertyValue Property="ValueListProperty" String="Material"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialType"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialGroup"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialBaseUnit"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialGrossWeight"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialNetWeight"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialWeightUnit"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialManufacturerNumber"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="MaterialManufacturerPartNumber"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="AuthorizationGroup"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="IsBatchManagementRequired"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.ZC_IBP_669_RECRATERPTType/Location">
+				<Annotation Term="Common.ValueList">
+					<Record><PropertyValue Property="Label" String="Location"/><PropertyValue Property="CollectionPath" String="I_Location"/><PropertyValue Property="SearchSupported" Bool="true"/>
+						<PropertyValue Property="Parameters">
+							<Collection>
+								<Record Type="Common.ValueListParameterInOut"><PropertyValue Property="LocalDataProperty" PropertyPath="Location"/><PropertyValue Property="ValueListProperty" String="Location"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="Plant"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="AddressID"/></Record>
+								<Record Type="Common.ValueListParameterDisplayOnly"><PropertyValue Property="ValueListProperty" String="LocationName"/></Record>
+							</Collection>
+						</PropertyValue>
+					</Record>
+				</Annotation>
+			</Annotations>
+			<Annotations xmlns="http://docs.oasis-open.org/odata/ns/edm" Target="ZC_IBP_669_RECRATERPT_CDS.I_LocationType">
+				<Annotation Term="Common.SemanticKey">
+					<Collection>
+						<PropertyPath>Plant</PropertyPath>
+						<PropertyPath>Location</PropertyPath>
+					</Collection>
+				</Annotation>
+			</Annotations><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZC_IBP_669_RECRATERPT_CDS/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZC_IBP_669_RECRATERPT_CDS/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

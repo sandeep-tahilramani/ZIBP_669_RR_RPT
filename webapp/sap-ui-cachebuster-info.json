@@ -1,0 +1,22 @@
+{
+  "localService/ZC_IBP_669_RECRATERPT_CDS_VAN.xml": 1750939072000,
+  "i18n/ListReport/ZC_IBP_669_RECRATERPT/i18n.properties": 1750939072000,
+  "ext/controller/ListReportExt.controller.js": 1750939072000,
+  "manifest.json": 1750949978221,
+  "test/fakeLRep.json": 1750939072000,
+  "localService/mockserver.js": 1750939072000,
+  "Component.js": 1750939072000,
+  "manifest-bundle.zip": 1750949978260,
+  "Component-preload.js": 1750949978592,
+  "Component-dbg.js": 1750939072000,
+  "localService/mockserver-dbg.js": 1750939072000,
+  "ext/controller/ListReportExt-dbg.controller.js": 1750939072000,
+  "neo-app.json": 1750949978689,
+  "di.code-validation.core_issues.json": 1750949983965,
+  "resources.json": 1750949983979,
+  "test/flpSandboxMockServer.html": 1750939072000,
+  "test/flpSandbox.html": 1750939072000,
+  "localService/metadata.xml": 1750939072000,
+  "i18n/i18n.properties": 1750939072000,
+  "annotations/annotations.xml": 1750939072000
+}
